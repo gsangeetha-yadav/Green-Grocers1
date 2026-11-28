@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#176b45">
+  <meta name="description" content="Green Grocers — smart management for grocery shops.">
+  <title>Green Grocers | Every shop deserves intelligence</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard">
+      <span class="brand-mark">🌿</span>
+      <span><strong>Green Grocers</strong><small>Every shop deserves intelligence</small></span>
+    </a>
+
+    <div class="shop-chip">
+      <span class="shop-avatar">GG</span>
+      <span><b id="shopNameSide">My Grocery Shop</b><small>Shop workspace</small></span>
+    </div>
+
+    <nav class="nav-menu">
+      <p class="nav-label">WORKSPACE</p>
+      <button class="nav-link active" data-page="dashboard">▦ Dashboard</button>
+      <button class="nav-link" data-page="sales">＋ Record Sales</button>
+      <button class="nav-link" data-page="daily">▤ Daily Summary</button>
+      <button class="nav-link" data-page="monthly">▥ Monthly Reports</button>
+      <button class="nav-link" data-page="calendar">▦ Report Calendar</button>
+
+      <p class="nav-label">MANAGEMENT</p>
+      <button class="nav-link" data-page="stock">▣ Stock Management</button>
+      <button class="nav-link" data-page="prediction">⌁ Smart Stock Prediction</button>
+      <button class="nav-link" data-page="credit">◉ Credit Management</button>
+      <button class="nav-link" data-page="suppliers">♧ Suppliers & Purchases</button>
+
+      <p class="nav-label">INTELLIGENCE</p>
+      <button class="nav-link" data-page="assistant">✧ Voice Assistant</button>
+      <button class="nav-link" data-page="settings">⚙ Settings</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="help-card">
+        <b>Need a quick answer?</b>
+        <p>Ask your shop assistant about sales or stock.</p>
+        <button data-goto="assistant">Open assistant →</button>
+      </div>
+      <small class="sidebar-foot">GREEN GROCERS · DEMO EDITION</small>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu">☰</button>
+      <div class="breadcrumb">
+        <span>Workspace</span> / <strong id="pageCrumb">Dashboard</strong>
+      </div>
+      <div class="top-actions">
+        <span class="today-pill" id="todayLabel"></span>
+        <button class="icon-button" data-goto="assistant">✧</button>
+        <button class="profile-button" data-goto="settings">
+          <span class="profile-avatar">GG</span>
+          <span><b id="shopNameTop">My Shop</b><small>Shop owner</small></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- DASHBOARD -->
+      <section class="page active" id="page-dashboard">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow">SHOP OVERVIEW</p>
+            <h1>Good day, shopkeeper 👋</h1>
+            <p class="muted">Here's what's happening in your shop today.</p>
+          </div>
+          <button class="btn btn-primary" data-goto="sales">＋ Record a sale</button>
+        </div>
+
+        <div class="metric-grid">
+          <article class="metric-card">
+            <div class="metric-top"><span>Today's revenue</span><span class="metric-icon green">₹</span></div>
+            <strong id="dashRevenue">₹0</strong>
+            <small class="muted">Sales recorded today</small>
+          </article>
+          <article class="metric-card">
+            <div class="metric-top"><span>Transactions</span><span class="metric-icon blue">↗</span></div>
+            <strong id="dashTransactions">0</strong>
+            <small class="muted">Bills completed today</small>
+          </article>
+          <article class="metric-card">
+            <div class="metric-top"><span>Products in stock</span><span class="metric-icon purple">▣</span></div>
+            <strong id="dashPro
